@@ -1,0 +1,23 @@
+{
+  "name": "Cross & O \u2014 Tic-Tac-Toe",
+  "short_name": "Cross & O",
+  "description": "Neon Tic-Tac-Toe with vs AI and 2-Player modes.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090e1c",
+  "theme_color": "#090e1c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
